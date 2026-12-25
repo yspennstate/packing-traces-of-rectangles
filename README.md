@@ -1,5 +1,7 @@
 # Packing the traces of rectangles on horizontal lines
 
+Zenodo: [doi:10.5281/zenodo.24522464](https://doi.org/10.5281/zenodo.24522464) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 Let F be a finite family of closed axis-parallel rectangles in the plane and L a finite set of horizontal
