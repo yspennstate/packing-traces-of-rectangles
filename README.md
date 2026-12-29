@@ -13,7 +13,7 @@ the constant cannot be below 5/2, and 5/2 is the best constant for four or five 
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper (build with `pdflatex main.tex` twice).
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24522465)): the paper (build with `pdflatex main.tex` twice).
 - `code/check_traces.py`: checks the lemmas of Sections 2 and 3 on random families of rectangles with small
   integer coordinates (three generators: free placement, stacked on consecutive line blocks, and dense stacks
   aimed at four-cycles), then the five-cycle example and its variants, and rebuilds the Thomas-Walls graph
